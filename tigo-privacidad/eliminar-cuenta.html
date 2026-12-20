@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliminar cuenta · Tigo</title>
+<meta name="description" content="Cómo eliminar tu cuenta de la aplicación Tigo y qué ocurre con tus datos.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#1F5FA8; --blue-dark:#17497F; --green:#4C9644;
+    --ink:#22272E; --body:#454C56; --muted:#7A828C;
+    --line:#E4E9F0; --sand:#F4F7FB; --white:#fff;
+    --radius:14px; --maxw:820px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth; scroll-padding-top:76px;}
+  body{
+    margin:0; background:var(--white); color:var(--body);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-size:16.5px; line-height:1.72; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  /* Cabecera */
+  header{
+    background:linear-gradient(160deg,var(--blue) 0%,var(--blue-dark) 100%);
+    color:#fff; padding:46px 0 40px;
+  }
+  header img{height:56px; display:block; margin-bottom:22px;}
+  header h1{margin:0 0 6px; font-size:32px; font-weight:700; letter-spacing:-.6px; line-height:1.2;}
+  header .sub{margin:0; font-size:16.5px; opacity:.88; font-weight:400; max-width:620px;}
+  header .date{margin:20px 0 0; font-size:14px; opacity:.78; font-weight:400;}
+
+  /* Selector de idioma */
+  nav{
+    position:sticky; top:0; z-index:10;
+    background:rgba(255,255,255,.92); backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex; gap:6px; overflow-x:auto; padding-top:10px; padding-bottom:10px;}
+  nav a{
+    flex:0 0 auto; padding:7px 16px; border-radius:999px; border:0;
+    color:var(--muted); text-decoration:none; font-size:14.5px; font-weight:500;
+    transition:background .15s,color .15s;
+  }
+  nav a:hover{background:var(--sand); color:var(--blue); border:0;}
+
+  /* Contenido */
+  main{padding:44px 0 0;}
+  section{display:none; animation:fade .25s ease; scroll-margin-top:24px; padding-top:8px;}
+  section:target{display:block;}
+  section#es{display:block;}
+  body:has(section:target) section#es:not(:target){display:none;}
+  @keyframes fade{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:none;}}
+
+  .date{color:var(--muted); font-size:14px;}
+  section > .date:first-child{display:none;}
+
+  h2{
+    font-size:20.5px; font-weight:600; color:var(--ink);
+    margin:42px 0 12px; letter-spacing:-.25px; scroll-margin-top:80px;
+    padding-top:2px;
+  }
+  section > h2:first-of-type{margin-top:0;}
+  p{margin:0 0 14px;}
+  ul{padding-left:22px; margin:0 0 14px;}
+  li{margin-bottom:7px;}
+  strong{color:var(--ink); font-weight:600;}
+  a{color:var(--blue); text-decoration:none; border-bottom:1px solid rgba(31,95,168,.28);}
+  a:hover{border-bottom-color:var(--blue);}
+
+  /* Tabla */
+  .table-wrap{overflow-x:auto; margin:16px 0 20px; border:1px solid var(--line); border-radius:var(--radius);}
+  table{width:100%; border-collapse:collapse; font-size:15.5px;}
+  th,td{text-align:left; padding:13px 16px; vertical-align:top;}
+  th{background:var(--sand); font-weight:600; color:var(--ink); font-size:14px; letter-spacing:.2px;}
+  tr + tr td{border-top:1px solid var(--line);}
+  td:first-child{font-weight:500; color:var(--ink); white-space:nowrap;}
+  @media(max-width:560px){td:first-child{white-space:normal;}}
+
+  /* Caja resumen */
+  .box{
+    background:var(--sand); border:1px solid var(--line); border-left:4px solid var(--green);
+    border-radius:var(--radius); padding:18px 20px; margin:34px 0 8px; font-size:16px;
+  }
+
+  /* Pie */
+  footer{
+    margin-top:56px; border-top:1px solid var(--line); background:var(--sand);
+    padding:30px 0 40px; color:var(--muted); font-size:14.5px;
+  }
+  footer .name{color:var(--ink); font-weight:600; display:block; margin-bottom:4px;}
+  footer a{color:var(--blue);}
+
+  @media(max-width:600px){
+    body{font-size:15.5px; line-height:1.68;}
+    .wrap{padding:0 18px;}
+    header{padding:30px 0 26px;}
+    header h1{font-size:25px;}
+    header img{height:40px; margin-bottom:16px;}
+    header .sub{font-size:14.5px;}
+    header .date{font-size:13px; margin-top:14px;}
+    nav .wrap{gap:2px;}
+    nav a{padding:6px 12px; font-size:14px;}
+    main{padding:32px 0 0;}
+    h2{font-size:17.5px; margin:32px 0 10px;}
+    th,td{padding:11px 13px; font-size:14.5px;}
+    .box{padding:16px 18px; font-size:15px;}
+  }
+
+  ol.steps{padding-left:0; list-style:none; counter-reset:s; margin:0 0 14px;}
+  ol.steps li{counter-increment:s; position:relative; padding:10px 0 10px 46px; border-bottom:1px solid var(--line);}
+  ol.steps li:last-child{border-bottom:0;}
+  ol.steps li::before{content:counter(s); position:absolute; left:0; top:9px; width:30px; height:30px; border-radius:50%;
+    background:var(--blue); color:#fff; font-weight:600; font-size:15px; display:flex; align-items:center; justify-content:center;}
+  .tag{display:inline-block; font-size:13px; font-weight:600; padding:3px 10px; border-radius:999px; margin-left:6px; vertical-align:middle;}
+  .tag.fast{background:#E6F2E4; color:#2F6B28;}
+  .tag.slow{background:#EEF3F8; color:#1F5FA8;}
+  .warn{background:#FFF6E0; border:1px solid #F3DDA0; border-left:4px solid #E0A800; border-radius:var(--radius); padding:16px 20px; margin:26px 0 8px;}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="logo.png" alt="Tigo — un poco de todo">
+    <h1>Eliminar cuenta · Delete account</h1>
+    <p class="sub">Tigo — un poco de todo · Pollença, Mallorca</p>
+  </div>
+</header>
+<nav>
+  <div class="wrap">
+    <a href="#es">Español</a><a href="#ca">Català</a><a href="#en">English</a><a href="#zh">中文</a><a href="#de">Deutsch</a>
+  </div>
+</nav>
+<main class="wrap">
+<section id="es">
+  <h2 style="margin-top:0;font-size:26px">Eliminar tu cuenta</h2>
+  <p>Esta página explica cómo eliminar tu cuenta de la aplicación <strong>Tigo</strong> (Google Play y App Store) y qué ocurre con tus datos. Puedes hacerlo desde la propia aplicación o, si ya no la tienes instalada, por correo electrónico.</p>
+  <h2>Opción 1 · Desde la aplicación <span class="tag fast">Inmediato</span></h2>
+  <ol class="steps"><li>Abre la aplicación Tigo y entra con tu número de teléfono y tu PIN de 6 números.</li><li>Ve a la pestaña <strong>Perfil</strong>.</li><li>Pulsa <strong>Eliminar mi cuenta</strong> y confirma.</li></ol>
+  <p>La cuenta y todos sus datos se eliminan en ese mismo momento. Si no recuerdas tu PIN, pide en la tienda que te permitan crear uno nuevo.</p>
+  <h2>Opción 2 · Sin la aplicación, por correo <span class="tag slow">Máx. 30 días</span></h2>
+  <ol class="steps"><li>Escribe a <a href="mailto:tigoupdt@gmail.com?subject=Eliminar%20mi%20cuenta">tigoupdt@gmail.com</a> con el asunto <strong>«Eliminar mi cuenta»</strong>. No hace falta que expliques el motivo.</li><li>Indica tu <strong>nombre</strong> y el <strong>número de teléfono</strong> de la cuenta.</li><li>Eliminaremos tu cuenta en un plazo máximo de 30 días y te lo confirmaremos por correo.</li></ol>
+  <p>Para que nadie pueda borrar la cuenta de otra persona, antes de eliminarla podemos pedirte que confirmes que la cuenta es tuya.</p>
+  <h2>Qué datos se eliminan</h2>
+  <div class="table-wrap"><table><tr><th>Dato</th><th>Qué pasa</th></tr><tr><td>Nombre y número de teléfono</td><td>Se eliminan</td></tr><tr><td>PIN (guardado cifrado)</td><td>Se elimina</td></tr><tr><td>Saldo de puntos</td><td>Se elimina</td></tr><tr><td>Historial de puntos, compras registradas, vales y regalos</td><td>Se elimina</td></tr><tr><td>Identificador de notificaciones del móvil</td><td>Se elimina</td></tr><tr><td>Preferencias (idioma y avisos)</td><td>Se eliminan</td></tr></table></div>
+  <p>La eliminación es definitiva: no se puede deshacer ni recuperar la cuenta después.</p>
+  <h2>Qué se conserva y durante cuánto tiempo</h2>
+  <ul><li><strong>Ningún dato vinculado a ti</strong> permanece en la aplicación tras la eliminación.</li><li><strong>Copias de seguridad técnicas</strong> del proveedor de alojamiento: pueden contener tus datos durante un máximo de <strong>30 días</strong>, tras los cuales desaparecen de forma automática.</li><li><strong>Tickets de compra de la tienda</strong>: se registran en la caja de la tienda, que es independiente de la aplicación, y se conservan según exige la normativa fiscal.</li></ul>
+  <div class="warn"><strong>Importante:</strong> al eliminar la cuenta se pierden los puntos acumulados y los regalos pendientes. No se pueden recuperar ni compensar.</div>
+  <p style="margin-top:22px">Más información en nuestra <a href="./">política de privacidad</a>.</p>
+</section>
+<section id="ca">
+  <h2 style="margin-top:0;font-size:26px">Eliminar el teu compte</h2>
+  <p>Aquesta pàgina explica com eliminar el teu compte de l'aplicació <strong>Tigo</strong> (Google Play i App Store) i què passa amb les teves dades. Ho pots fer des de la mateixa aplicació o, si ja no la tens instal·lada, per correu electrònic.</p>
+  <h2>Opció 1 · Des de l'aplicació <span class="tag fast">Immediat</span></h2>
+  <ol class="steps"><li>Obre l'aplicació Tigo i entra amb el teu número de telèfon i el teu PIN de 6 números.</li><li>Ves a la pestanya <strong>Perfil</strong>.</li><li>Prem <strong>Eliminar el meu compte</strong> i confirma.</li></ol>
+  <p>El compte i totes les seves dades s'eliminen en aquell mateix moment. Si no recordes el PIN, demana a la botiga que et permetin crear-ne un de nou.</p>
+  <h2>Opció 2 · Sense l'aplicació, per correu <span class="tag slow">Màx. 30 dies</span></h2>
+  <ol class="steps"><li>Escriu a <a href="mailto:tigoupdt@gmail.com?subject=Eliminar%20el%20meu%20compte">tigoupdt@gmail.com</a> amb l'assumpte <strong>«Eliminar el meu compte»</strong>. No cal que expliquis el motiu.</li><li>Indica el teu <strong>nom</strong> i el <strong>número de telèfon</strong> del compte.</li><li>Eliminarem el teu compte en un termini màxim de 30 dies i t'ho confirmarem per correu.</li></ol>
+  <p>Perquè ningú pugui esborrar el compte d'una altra persona, abans d'eliminar-lo et podem demanar que confirmis que el compte és teu.</p>
+  <h2>Quines dades s'eliminen</h2>
+  <div class="table-wrap"><table><tr><th>Dada</th><th>Què passa</th></tr><tr><td>Nom i número de telèfon</td><td>S'eliminen</td></tr><tr><td>PIN (guardat xifrat)</td><td>S'elimina</td></tr><tr><td>Saldo de punts</td><td>S'elimina</td></tr><tr><td>Historial de punts, compres registrades, vals i regals</td><td>S'elimina</td></tr><tr><td>Identificador de notificacions del mòbil</td><td>S'elimina</td></tr><tr><td>Preferències (idioma i avisos)</td><td>S'eliminen</td></tr></table></div>
+  <p>L'eliminació és definitiva: no es pot desfer ni recuperar el compte després.</p>
+  <h2>Què es conserva i durant quant de temps</h2>
+  <ul><li><strong>Cap dada vinculada a tu</strong> roman a l'aplicació després de l'eliminació.</li><li><strong>Còpies de seguretat tècniques</strong> del proveïdor d'allotjament: poden contenir les teves dades durant un màxim de <strong>30 dies</strong>, després dels quals desapareixen automàticament.</li><li><strong>Tiquets de compra de la botiga</strong>: es registren a la caixa de la botiga, que és independent de l'aplicació, i es conserven segons exigeix la normativa fiscal.</li></ul>
+  <div class="warn"><strong>Important:</strong> en eliminar el compte es perden els punts acumulats i els regals pendents. No es poden recuperar ni compensar.</div>
+  <p style="margin-top:22px">Més informació a la nostra <a href="./#ca">política de privacitat</a>.</p>
+</section>
+<section id="en">
+  <h2 style="margin-top:0;font-size:26px">Delete your account</h2>
+  <p>This page explains how to delete your account in the <strong>Tigo</strong> app (Google Play and App Store) and what happens to your data. You can do it from the app itself or, if you no longer have it installed, by email.</p>
+  <h2>Option 1 · From the app <span class="tag fast">Immediate</span></h2>
+  <ol class="steps"><li>Open the Tigo app and sign in with your phone number and your 6-digit PIN.</li><li>Go to the <strong>Profile</strong> tab.</li><li>Tap <strong>Delete my account</strong> and confirm.</li></ol>
+  <p>The account and all its data are deleted right away. If you don't remember your PIN, ask in the shop to let you create a new one.</p>
+  <h2>Option 2 · Without the app, by email <span class="tag slow">Max. 30 days</span></h2>
+  <ol class="steps"><li>Write to <a href="mailto:tigoupdt@gmail.com?subject=Delete%20my%20account">tigoupdt@gmail.com</a> with the subject <strong>“Delete my account”</strong>. You don't need to give a reason.</li><li>Include your <strong>name</strong> and the account's <strong>phone number</strong>.</li><li>We will delete your account within 30 days at most and confirm it by email.</li></ol>
+  <p>So that nobody can delete someone else's account, we may ask you to confirm that the account is yours before deleting it.</p>
+  <h2>What data is deleted</h2>
+  <div class="table-wrap"><table><tr><th>Data</th><th>What happens</th></tr><tr><td>Name and phone number</td><td>Deleted</td></tr><tr><td>PIN (stored encrypted)</td><td>Deleted</td></tr><tr><td>Points balance</td><td>Deleted</td></tr><tr><td>History of points, recorded purchases, vouchers and rewards</td><td>Deleted</td></tr><tr><td>Phone notification identifier</td><td>Deleted</td></tr><tr><td>Preferences (language and alerts)</td><td>Deleted</td></tr></table></div>
+  <p>Deletion is permanent: it cannot be undone and the account cannot be recovered afterwards.</p>
+  <h2>What is kept and for how long</h2>
+  <ul><li><strong>No data linked to you</strong> remains in the app after deletion.</li><li><strong>Technical backups</strong> of the hosting provider may contain your data for up to <strong>30 days</strong>, after which it is removed automatically.</li><li><strong>Shop receipts</strong>: purchases are recorded on the shop's till, which is independent of the app, and kept as required by tax law.</li></ul>
+  <div class="warn"><strong>Important:</strong> deleting your account means losing your accumulated points and any pending rewards. They cannot be recovered or compensated.</div>
+  <p style="margin-top:22px">More information in our <a href="./#en">privacy policy</a>.</p>
+</section>
+<section id="zh">
+  <h2 style="margin-top:0;font-size:26px">删除您的账户</h2>
+  <p>本页说明如何删除您在 <strong>Tigo</strong> 应用（Google Play 和 App Store）中的账户，以及您的数据将如何处理。您可以直接在应用内删除；如已卸载应用，也可以通过电子邮件申请。</p>
+  <h2>方式一 · 在应用内删除 <span class="tag fast">立即生效</span></h2>
+  <ol class="steps"><li>打开 Tigo 应用，使用您的手机号码和 6 位数 PIN 码登录。</li><li>进入 <strong>我的</strong> 页面。</li><li>点击 <strong>注销我的账户</strong> 并确认。</li></ol>
+  <p>账户及其全部数据将立即删除。如您忘记了 PIN 码，可以在店内请工作人员允许您设置新的 PIN 码。</p>
+  <h2>方式二 · 不使用应用，通过邮件申请 <span class="tag slow">最多 30 天</span></h2>
+  <ol class="steps"><li>发送邮件至 <a href="mailto:tigoupdt@gmail.com?subject=Delete%20my%20account">tigoupdt@gmail.com</a>，邮件主题请写 <strong>「删除我的账户」</strong>，无需说明原因。</li><li>请注明您的<strong>姓名</strong>和账户绑定的<strong>手机号码</strong>。</li><li>我们将在最多 30 天内删除您的账户，并通过邮件向您确认。</li></ol>
+  <p>为防止他人删除您的账户，删除前我们可能会请您确认该账户属于您本人。</p>
+  <h2>将删除哪些数据</h2>
+  <div class="table-wrap"><table><tr><th>数据</th><th>处理方式</th></tr><tr><td>姓名与手机号码</td><td>删除</td></tr><tr><td>PIN 码（加密保存）</td><td>删除</td></tr><tr><td>积分余额</td><td>删除</td></tr><tr><td>积分、消费、代金券与礼品记录</td><td>删除</td></tr><tr><td>手机通知标识符</td><td>删除</td></tr><tr><td>偏好设置（语言与通知）</td><td>删除</td></tr></table></div>
+  <p>删除为永久操作：无法撤销，删除后账户也无法恢复。</p>
+  <h2>保留哪些数据及保留期限</h2>
+  <ul><li>删除后，应用内<strong>不会保留任何与您相关的数据</strong>。</li><li>托管服务商的<strong>技术备份</strong>可能在最多 <strong>30 天</strong>内仍包含您的数据，之后会自动清除。</li><li><strong>店内购物小票</strong>：由店铺收银系统记录，该系统独立于本应用，并依据税务法规保存。</li></ul>
+  <div class="warn"><strong>重要提示：</strong>删除账户后，已累积的积分和未领取的礼品将全部失效，无法恢复或补偿。</div>
+  <p style="margin-top:22px">更多信息请查看我们的 <a href="./#zh">隐私政策</a>。</p>
+</section>
+<section id="de">
+  <h2 style="margin-top:0;font-size:26px">Konto löschen</h2>
+  <p>Auf dieser Seite erfährst du, wie du dein Konto in der App <strong>Tigo</strong> (Google Play und App Store) löschst und was mit deinen Daten geschieht. Du kannst es direkt in der App tun oder, falls du sie nicht mehr installiert hast, per E-Mail.</p>
+  <h2>Option 1 · In der App <span class="tag fast">Sofort</span></h2>
+  <ol class="steps"><li>Öffne die App Tigo und melde dich mit deiner Telefonnummer und deiner 6-stelligen PIN an.</li><li>Gehe zum Tab <strong>Profil</strong>.</li><li>Tippe auf <strong>Mein Konto löschen</strong> und bestätige.</li></ol>
+  <p>Das Konto und alle zugehörigen Daten werden sofort gelöscht. Wenn du deine PIN vergessen hast, bitte im Laden darum, eine neue festlegen zu dürfen.</p>
+  <h2>Option 2 · Ohne App, per E-Mail <span class="tag slow">Max. 30 Tage</span></h2>
+  <ol class="steps"><li>Schreibe an <a href="mailto:tigoupdt@gmail.com?subject=Konto%20l%C3%B6schen">tigoupdt@gmail.com</a> mit dem Betreff <strong>„Konto löschen“</strong>. Einen Grund musst du nicht angeben.</li><li>Gib deinen <strong>Namen</strong> und die <strong>Telefonnummer</strong> des Kontos an.</li><li>Wir löschen dein Konto innerhalb von höchstens 30 Tagen und bestätigen es dir per E-Mail.</li></ol>
+  <p>Damit niemand das Konto einer anderen Person löschen kann, bitten wir dich eventuell vor dem Löschen zu bestätigen, dass das Konto dir gehört.</p>
+  <h2>Welche Daten gelöscht werden</h2>
+  <div class="table-wrap"><table><tr><th>Daten</th><th>Was passiert</th></tr><tr><td>Name und Telefonnummer</td><td>Gelöscht</td></tr><tr><td>PIN (verschlüsselt gespeichert)</td><td>Gelöscht</td></tr><tr><td>Punktestand</td><td>Gelöscht</td></tr><tr><td>Verlauf von Punkten, erfassten Einkäufen, Gutscheinen und Prämien</td><td>Gelöscht</td></tr><tr><td>Benachrichtigungs-Kennung des Handys</td><td>Gelöscht</td></tr><tr><td>Einstellungen (Sprache und Hinweise)</td><td>Gelöscht</td></tr></table></div>
+  <p>Die Löschung ist endgültig: Sie kann nicht rückgängig gemacht und das Konto danach nicht wiederhergestellt werden.</p>
+  <h2>Was aufbewahrt wird und wie lange</h2>
+  <ul><li><strong>Keine Daten mit Bezug zu dir</strong> verbleiben nach der Löschung in der App.</li><li><strong>Technische Sicherungskopien</strong> des Hosting-Anbieters können deine Daten höchstens <strong>30 Tage</strong> lang enthalten und werden danach automatisch entfernt.</li><li><strong>Kassenbelege des Ladens</strong>: Einkäufe werden an der Ladenkasse erfasst, die von der App unabhängig ist, und gemäß den steuerrechtlichen Vorschriften aufbewahrt.</li></ul>
+  <div class="warn"><strong>Wichtig:</strong> Beim Löschen des Kontos verfallen deine gesammelten Punkte und offenen Prämien. Sie können weder wiederhergestellt noch erstattet werden.</div>
+  <p style="margin-top:22px">Mehr dazu in unserer <a href="./#de">Datenschutzerklärung</a>.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span class="name">Tigo — un poco de todo</span>
+    Carrer de Cecili Metel 6, 07460 Pollença, Illes Balears<br>
+    <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> · <a href="./">Política de privacidad</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Tigo</title>
+<meta name="description" content="Política de privacidad de la aplicación de fidelización de Tigo, un poco de todo (Pollença, Mallorca).">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#1F5FA8; --blue-dark:#17497F; --green:#4C9644;
+    --ink:#22272E; --body:#454C56; --muted:#7A828C;
+    --line:#E4E9F0; --sand:#F4F7FB; --white:#fff;
+    --radius:14px; --maxw:820px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth; scroll-padding-top:76px;}
+  body{
+    margin:0; background:var(--white); color:var(--body);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-size:16.5px; line-height:1.72; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  /* Cabecera */
+  header{
+    background:linear-gradient(160deg,var(--blue) 0%,var(--blue-dark) 100%);
+    color:#fff; padding:46px 0 40px;
+  }
+  header img{height:56px; display:block; margin-bottom:22px;}
+  header h1{margin:0 0 6px; font-size:32px; font-weight:700; letter-spacing:-.6px; line-height:1.2;}
+  header .sub{margin:0; font-size:16.5px; opacity:.88; font-weight:400; max-width:620px;}
+  header .date{margin:20px 0 0; font-size:14px; opacity:.78; font-weight:400;}
+
+  /* Selector de idioma */
+  nav{
+    position:sticky; top:0; z-index:10;
+    background:rgba(255,255,255,.92); backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex; gap:6px; overflow-x:auto; padding-top:10px; padding-bottom:10px;}
+  nav a{
+    flex:0 0 auto; padding:7px 16px; border-radius:999px; border:0;
+    color:var(--muted); text-decoration:none; font-size:14.5px; font-weight:500;
+    transition:background .15s,color .15s;
+  }
+  nav a:hover{background:var(--sand); color:var(--blue); border:0;}
+
+  /* Contenido */
+  main{padding:44px 0 0;}
+  section{display:none; animation:fade .25s ease; scroll-margin-top:24px; padding-top:8px;}
+  section:target{display:block;}
+  section#es{display:block;}
+  body:has(section:target) section#es:not(:target){display:none;}
+  @keyframes fade{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:none;}}
+
+  .date{color:var(--muted); font-size:14px;}
+  section > .date:first-child{display:none;}
+
+  h2{
+    font-size:20.5px; font-weight:600; color:var(--ink);
+    margin:42px 0 12px; letter-spacing:-.25px; scroll-margin-top:80px;
+    padding-top:2px;
+  }
+  section > h2:first-of-type{margin-top:0;}
+  p{margin:0 0 14px;}
+  ul{padding-left:22px; margin:0 0 14px;}
+  li{margin-bottom:7px;}
+  strong{color:var(--ink); font-weight:600;}
+  a{color:var(--blue); text-decoration:none; border-bottom:1px solid rgba(31,95,168,.28);}
+  a:hover{border-bottom-color:var(--blue);}
+
+  /* Tabla */
+  .table-wrap{overflow-x:auto; margin:16px 0 20px; border:1px solid var(--line); border-radius:var(--radius);}
+  table{width:100%; border-collapse:collapse; font-size:15.5px;}
+  th,td{text-align:left; padding:13px 16px; vertical-align:top;}
+  th{background:var(--sand); font-weight:600; color:var(--ink); font-size:14px; letter-spacing:.2px;}
+  tr + tr td{border-top:1px solid var(--line);}
+  td:first-child{font-weight:500; color:var(--ink); white-space:nowrap;}
+  @media(max-width:560px){td:first-child{white-space:normal;}}
+
+  /* Caja resumen */
+  .box{
+    background:var(--sand); border:1px solid var(--line); border-left:4px solid var(--green);
+    border-radius:var(--radius); padding:18px 20px; margin:34px 0 8px; font-size:16px;
+  }
+
+  /* Pie */
+  footer{
+    margin-top:56px; border-top:1px solid var(--line); background:var(--sand);
+    padding:30px 0 40px; color:var(--muted); font-size:14.5px;
+  }
+  footer .name{color:var(--ink); font-weight:600; display:block; margin-bottom:4px;}
+  footer a{color:var(--blue);}
+
+  @media(max-width:600px){
+    body{font-size:15.5px; line-height:1.68;}
+    .wrap{padding:0 18px;}
+    header{padding:30px 0 26px;}
+    header h1{font-size:25px;}
+    header img{height:40px; margin-bottom:16px;}
+    header .sub{font-size:14.5px;}
+    header .date{font-size:13px; margin-top:14px;}
+    nav .wrap{gap:2px;}
+    nav a{padding:6px 12px; font-size:14px;}
+    main{padding:32px 0 0;}
+    h2{font-size:17.5px; margin:32px 0 10px;}
+    th,td{padding:11px 13px; font-size:14.5px;}
+    .box{padding:16px 18px; font-size:15px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img src="logo.png" alt="Tigo — un poco de todo">
+    <h1>Política de privacidad</h1>
+    <p class="sub">Aplicación de fidelización de Tigo — un poco de todo · Pollença, Mallorca</p>
+    <p class="date">Última actualización: 15 de noviembre de 2026</p>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#es">Español</a>
+    <a href="#ca">Català</a>
+    <a href="#en">English</a>
+    <a href="#zh">中文</a>
+    <a href="#de">Deutsch</a>
+  </div>
+</nav>
+
+<main class="wrap">
+<section id="es">
+<p class="date">Última actualización: 15 de noviembre de 2026</p>
+
+  <h2>1. Quién es responsable de tus datos</h2>
+  <p>El responsable es <strong>Tigo — un poco de todo</strong>, comercio con domicilio en Carrer de Cecili Metel 6, 07460 Pollença (Illes Balears, España), titular de la aplicación Tigo, disponible en Google Play (Android) y en la App Store (iPhone).</p>
+  <p>Correo de contacto para cualquier cuestión relacionada con tus datos: <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>.</p>
+
+  <h2>2. Qué datos recogemos</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Dato</th><th>Para qué</th></tr>
+    <tr><td>Nombre</td><td>Identificarte en caja al sumar o entregar puntos</td></tr>
+    <tr><td>Número de teléfono</td><td>Identificar tu cuenta y entrar en la aplicación</td></tr>
+    <tr><td>PIN de 6 números</td><td>Entrar en la aplicación. Se guarda cifrado de forma irreversible: nadie, tampoco la tienda, puede leerlo</td></tr>
+    <tr><td>Importe de tus compras en la tienda</td><td>Calcular los puntos que te corresponden</td></tr>
+    <tr><td>Saldo e historial de puntos, vales y regalos</td><td>Gestionar el programa de fidelización</td></tr>
+    <tr><td>Identificador de notificaciones de tu móvil</td><td>Enviarte avisos de novedades y de tus puntos, solo si los activas</td></tr>
+    <tr><td>Idioma elegido y preferencias de avisos</td><td>Mostrarte la aplicación y los avisos en tu idioma</td></tr>
+    <tr><td>Dirección IP, de forma temporal</td><td>Limitar los intentos de acceso y evitar abusos. Se borra en uno o dos días</td></tr>
+  </table></div>
+  <p>Entras con tu número de teléfono y un PIN de 6 números que eliges tú: no pedimos correo electrónico ni enviamos SMS. No recogemos tu ubicación, tu agenda de contactos, tus fotos ni ningún dato de pago. La aplicación no realiza cobros: todas las compras se pagan en la tienda física.</p>
+
+  <h2>3. Por qué podemos tratarlos</h2>
+  <ul>
+    <li><strong>Para cumplir con lo que te ofrecemos</strong> (artículo 6.1.b del RGPD): sin tus datos no podríamos llevar la cuenta de tus puntos ni entregarte los regalos.</li>
+    <li><strong>Con tu consentimiento</strong> (artículo 6.1.a): las notificaciones. Puedes retirarlo cuando quieras desde los ajustes de tu móvil, y los recordatorios también desde tu perfil en la aplicación.</li>
+    <li><strong>Por interés legítimo</strong> (artículo 6.1.f): proteger las cuentas, limitando temporalmente los intentos de acceso.</li>
+  </ul>
+
+  <h2>4. Quién más los ve</h2>
+  <p>No vendemos ni cedemos tus datos a nadie. Solo los tratan, por cuenta nuestra, los proveedores técnicos que hacen funcionar la aplicación:</p>
+  <ul>
+    <li><strong>Supabase</strong> — base de datos y cuentas. Servidores en París (Unión Europea).</li>
+    <li><strong>Expo</strong> — envío de los avisos y descarga de las actualizaciones de la aplicación. Para los avisos recibe únicamente el identificador de tu móvil y el texto del aviso.</li>
+    <li><strong>Apple Push Notification service</strong> — entrega de los avisos en iPhone.</li>
+    <li><strong>Firebase Cloud Messaging</strong> (Google) — entrega de los avisos en Android.</li>
+    <li><strong>Google Gemini</strong> — solo lo usan los administradores de la tienda para describir y traducir los productos y los avisos. No recibe ningún dato de los clientes.</li>
+  </ul>
+  <p>La aplicación se descarga desde Google Play o la App Store, que tratan sus propios datos según sus políticas. Estos proveedores pueden implicar transferencias fuera del Espacio Económico Europeo, amparadas en las cláusulas contractuales tipo aprobadas por la Comisión Europea.</p>
+
+  <h2>5. Cuánto tiempo los guardamos</h2>
+  <p>Mientras tengas la cuenta abierta. Si eliminas tu cuenta, se borran tus datos personales y tu saldo de puntos de forma inmediata e irreversible. La dirección IP usada para limitar los intentos de acceso se borra en uno o dos días. Los registros contables anónimos de la tienda pueden conservarse por obligación legal.</p>
+  <p>Ten en cuenta que tus puntos caducan si no realizas ninguna compra durante seis meses; te avisamos antes de que ocurra.</p>
+
+  <h2>6. Tus derechos</h2>
+  <p>Puedes acceder a tus datos, corregirlos, borrarlos, limitar u oponerte a su tratamiento, y pedir que te los entreguemos en un formato portable. Para ejercerlos, escribe a <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>; te responderemos en el plazo de un mes.</p>
+  <p>Puedes eliminar tu cuenta tú mismo, en cualquier momento, desde <em>Perfil → Eliminar mi cuenta</em> dentro de la aplicación. Si ya no tienes la aplicación, escribe a <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> (más detalles en <a href="eliminar-cuenta.html">Eliminar cuenta</a>).</p>
+  <p>Si consideras que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">www.aepd.es</a>).</p>
+
+  <h2>7. Menores</h2>
+  <p>La aplicación no está dirigida a menores de 14 años. Si detectamos una cuenta de un menor de esa edad sin autorización de sus padres o tutores, la eliminaremos.</p>
+
+  <h2>8. Seguridad</h2>
+  <p>Las comunicaciones viajan cifradas y el acceso a los datos está restringido por reglas que impiden que un cliente vea la información de otro. El PIN se guarda cifrado y, tras cinco intentos fallidos, el acceso se bloquea durante 15 minutos. Solo el personal de la tienda puede consultar el saldo de un cliente, y únicamente al atenderle en caja.</p>
+
+  <h2>9. Cambios en esta política</h2>
+  <p>Si modificamos esta política, actualizaremos la fecha del encabezado y, si el cambio es relevante, te avisaremos dentro de la aplicación.</p>
+
+  <h2>10. Lista de espera de la versión para iPhone</h2>
+  <p>La lista de espera de la versión para iPhone está cerrada: la aplicación ya está en la App Store y la página de descarga ya no pide ningún dato. Los correos que se apuntaron (con el idioma del navegador y la fecha) se guardan en Supabase (Unión Europea) solo para avisar de que la app está disponible, en base al consentimiento dado. Borraremos la lista cuando se envíe el aviso o, como máximo, a los 24 meses. Puedes pedir que borremos tu correo antes escribiendo a <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>.</p>
+
+  <div class="box">
+    <strong>En resumen:</strong> entras con tu teléfono y un PIN, guardamos lo mínimo para llevar la cuenta de tus puntos, no lo vendemos a nadie y puedes borrarlo todo tú mismo desde la aplicación cuando quieras.
+  </div>
+</section>
+
+<section id="ca">
+<p class="date">Darrera actualització: 15 de novembre de 2026</p>
+
+  <h2>1. Qui és responsable de les teves dades</h2>
+  <p>El responsable és <strong>Tigo — un poco de todo</strong>, comerç amb domicili al Carrer de Cecili Metel 6, 07460 Pollença (Illes Balears, Espanya), titular de l'aplicació Tigo, disponible a Google Play (Android) i a l'App Store (iPhone).</p>
+  <p>Correu de contacte per a qualsevol qüestió relacionada amb les teves dades: <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>.</p>
+
+  <h2>2. Quines dades recollim</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Dada</th><th>Per a què</th></tr>
+    <tr><td>Nom</td><td>Identificar-te a la caixa en sumar o lliurar punts</td></tr>
+    <tr><td>Número de telèfon</td><td>Identificar el teu compte i entrar a l'aplicació</td></tr>
+    <tr><td>PIN de 6 números</td><td>Entrar a l'aplicació. Es guarda xifrat de manera irreversible: ningú, tampoc la botiga, el pot llegir</td></tr>
+    <tr><td>Import de les teves compres a la botiga</td><td>Calcular els punts que et corresponen</td></tr>
+    <tr><td>Saldo i historial de punts, vals i regals</td><td>Gestionar el programa de fidelització</td></tr>
+    <tr><td>Identificador de notificacions del teu mòbil</td><td>Enviar-te avisos de novetats i dels teus punts, només si els actives</td></tr>
+    <tr><td>Idioma triat i preferències d'avisos</td><td>Mostrar-te l'aplicació i els avisos en el teu idioma</td></tr>
+    <tr><td>Adreça IP, de manera temporal</td><td>Limitar els intents d'accés i evitar abusos. S'esborra en un o dos dies</td></tr>
+  </table></div>
+  <p>Hi entres amb el teu número de telèfon i un PIN de 6 números que tries tu: no demanem correu electrònic ni enviem SMS. No recollim la teva ubicació, la teva agenda de contactes, les teves fotos ni cap dada de pagament. L'aplicació no fa cobraments: totes les compres es paguen a la botiga física.</p>
+
+  <h2>3. Per què podem tractar-les</h2>
+  <ul>
+    <li><strong>Per complir el que t'oferim</strong> (article 6.1.b del RGPD): sense les teves dades no podríem portar el compte dels teus punts ni lliurar-te els regals.</li>
+    <li><strong>Amb el teu consentiment</strong> (article 6.1.a): les notificacions. El pots retirar quan vulguis des de la configuració del mòbil, i els recordatoris també des del teu perfil a l'aplicació.</li>
+    <li><strong>Per interès legítim</strong> (article 6.1.f): protegir els comptes, limitant temporalment els intents d'accés.</li>
+  </ul>
+
+  <h2>4. Qui més les veu</h2>
+  <p>No venem ni cedim les teves dades a ningú. Només les tracten, per compte nostre, els proveïdors tècnics que fan funcionar l'aplicació:</p>
+  <ul>
+    <li><strong>Supabase</strong> — base de dades i comptes. Servidors a París (Unió Europea).</li>
+    <li><strong>Expo</strong> — enviament dels avisos i descàrrega de les actualitzacions de l'aplicació. Per als avisos rep únicament l'identificador del teu mòbil i el text de l'avís.</li>
+    <li><strong>Apple Push Notification service</strong> — lliurament dels avisos a iPhone.</li>
+    <li><strong>Firebase Cloud Messaging</strong> (Google) — lliurament dels avisos a Android.</li>
+    <li><strong>Google Gemini</strong> — només el fan servir els administradors de la botiga per descriure i traduir els productes i els avisos. No rep cap dada dels clients.</li>
+  </ul>
+  <p>L'aplicació es descarrega des de Google Play o l'App Store, que tracten les seves pròpies dades segons les seves polítiques. Aquests proveïdors poden implicar transferències fora de l'Espai Econòmic Europeu, emparades en les clàusules contractuals tipus aprovades per la Comissió Europea.</p>
+
+  <h2>5. Quant temps les guardem</h2>
+  <p>Mentre tinguis el compte obert. Si elimines el compte, s'esborren les teves dades personals i el saldo de punts de manera immediata i irreversible. L'adreça IP usada per limitar els intents d'accés s'esborra en un o dos dies. Els registres comptables anònims de la botiga es poden conservar per obligació legal.</p>
+  <p>Tingues en compte que els punts caduquen si no fas cap compra durant sis mesos; t'avisem abans que passi.</p>
+
+  <h2>6. Els teus drets</h2>
+  <p>Pots accedir a les teves dades, corregir-les, esborrar-les, limitar-ne o oposar-te al tractament, i demanar que te les lliurem en un format portable. Per exercir aquests drets, escriu a <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>; et respondrem en el termini d'un mes.</p>
+  <p>Pots eliminar el compte tu mateix, en qualsevol moment, des de <em>Perfil → Eliminar el meu compte</em> dins de l'aplicació. Si ja no tens l'aplicació, escriu a <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> (més detalls a <a href="eliminar-cuenta.html#ca">Eliminar el compte</a>).</p>
+  <p>Si consideres que no hem atès bé la teva sol·licitud, pots reclamar davant l'Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es">www.aepd.es</a>).</p>
+
+  <h2>7. Menors</h2>
+  <p>L'aplicació no està adreçada a menors de 14 anys. Si detectem un compte d'un menor d'aquesta edat sense autorització dels pares o tutors, l'eliminarem.</p>
+
+  <h2>8. Seguretat</h2>
+  <p>Les comunicacions viatgen xifrades i l'accés a les dades està restringit per regles que impedeixen que un client vegi la informació d'un altre. El PIN es guarda xifrat i, després de cinc intents fallits, l'accés es bloqueja durant 15 minuts. Només el personal de la botiga pot consultar el saldo d'un client, i únicament quan l'atén a la caixa.</p>
+
+  <h2>9. Canvis en aquesta política</h2>
+  <p>Si modifiquem aquesta política, actualitzarem la data de l'encapçalament i, si el canvi és rellevant, t'avisarem dins de l'aplicació.</p>
+
+  <h2>10. Llista d'espera de la versió per a iPhone</h2>
+  <p>La llista d'espera de la versió per a iPhone està tancada: l'aplicació ja és a l'App Store i la pàgina de descàrrega ja no demana cap dada. Els correus que s'hi van apuntar (amb l'idioma del navegador i la data) es guarden a Supabase (Unió Europea) només per avisar que l'app està disponible, d'acord amb el consentiment donat. Esborrarem la llista quan s'enviï l'avís o, com a màxim, als 24 mesos. Pots demanar que esborrem el teu correu abans escrivint a <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>.</p>
+
+  <div class="box">
+    <strong>En resum:</strong> hi entres amb el teu telèfon i un PIN, guardem el mínim per portar el compte dels teus punts, no ho venem a ningú i ho pots esborrar tot tu mateix des de l'aplicació quan vulguis.
+  </div>
+</section>
+
+<section id="en">
+<p class="date">Last updated: 15 November 2026</p>
+
+  <h2>1. Who is responsible for your data</h2>
+  <p>The controller is <strong>Tigo — un poco de todo</strong>, a shop located at Carrer de Cecili Metel 6, 07460 Pollença (Balearic Islands, Spain), owner of the Tigo app, available on Google Play (Android) and the App Store (iPhone).</p>
+  <p>Contact email for any question about your data: <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>.</p>
+
+  <h2>2. What data we collect</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Data</th><th>Purpose</th></tr>
+    <tr><td>Name</td><td>Identifying you at the till when adding or redeeming points</td></tr>
+    <tr><td>Phone number</td><td>Identifying your account and signing in to the app</td></tr>
+    <tr><td>6-digit PIN</td><td>Signing in to the app. It is stored with irreversible encryption: nobody, not even the shop, can read it</td></tr>
+    <tr><td>Amount of your purchases in the shop</td><td>Calculating the points you earn</td></tr>
+    <tr><td>Balance and history of points, vouchers and rewards</td><td>Running the loyalty programme</td></tr>
+    <tr><td>Your phone's notification identifier</td><td>Sending you news and alerts about your points, only if you turn them on</td></tr>
+    <tr><td>Chosen language and notification preferences</td><td>Showing the app and notifications in your language</td></tr>
+    <tr><td>IP address, temporarily</td><td>Limiting sign-in attempts and preventing abuse. Deleted within one or two days</td></tr>
+  </table></div>
+  <p>You sign in with your phone number and a 6-digit PIN that you choose: we do not ask for an email address or send SMS. We do not collect your location, contacts, photos or any payment data. The app does not take payments: all purchases are paid in the physical shop.</p>
+
+  <h2>3. Why we may process it</h2>
+  <ul>
+    <li><strong>To provide what we offer you</strong> (Article 6(1)(b) GDPR): without your data we could not keep track of your points or give you your rewards.</li>
+    <li><strong>With your consent</strong> (Article 6(1)(a)): notifications. You can withdraw it at any time in your phone settings, and reminders also from your profile in the app.</li>
+    <li><strong>Legitimate interest</strong> (Article 6(1)(f)): protecting accounts by temporarily limiting sign-in attempts.</li>
+  </ul>
+
+  <h2>4. Who else sees it</h2>
+  <p>We do not sell or share your data with anyone. It is only processed, on our behalf, by the technical providers that make the app work:</p>
+  <ul>
+    <li><strong>Supabase</strong> — database and accounts. Servers in Paris (European Union).</li>
+    <li><strong>Expo</strong> — sending notifications and delivering app updates. For notifications it only receives your phone identifier and the text of the message.</li>
+    <li><strong>Apple Push Notification service</strong> — delivering notifications on iPhone.</li>
+    <li><strong>Firebase Cloud Messaging</strong> (Google) — delivering notifications on Android.</li>
+    <li><strong>Google Gemini</strong> — used only by the shop administrators to describe and translate products and notifications. It does not receive any customer data.</li>
+  </ul>
+  <p>The app is downloaded from Google Play or the App Store, which process their own data under their own policies. These providers may involve transfers outside the European Economic Area, covered by the standard contractual clauses approved by the European Commission.</p>
+
+  <h2>5. How long we keep it</h2>
+  <p>For as long as your account is open. If you delete your account, your personal data and points balance are erased immediately and irreversibly. The IP address used to limit sign-in attempts is deleted within one or two days. Anonymous accounting records of the shop may be kept where required by law.</p>
+  <p>Please note that your points expire if you make no purchase for six months; we will let you know before that happens.</p>
+
+  <h2>6. Your rights</h2>
+  <p>You can access, correct or delete your data, restrict or object to its processing, and ask us to give it to you in a portable format. To exercise these rights, write to <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>; we will reply within one month.</p>
+  <p>You can delete your account yourself at any time from <em>Profile → Delete my account</em> in the app. If you no longer have the app, write to <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> (more details in <a href="eliminar-cuenta.html#en">Delete account</a>).</p>
+  <p>If you believe we have not handled your request properly, you can lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es">www.aepd.es</a>).</p>
+
+  <h2>7. Minors</h2>
+  <p>The app is not intended for children under 14. If we find an account belonging to a child under that age without permission from their parents or guardians, we will delete it.</p>
+
+  <h2>8. Security</h2>
+  <p>Communications are encrypted, and access to the data is restricted by rules that prevent one customer from seeing another's information. The PIN is stored encrypted and, after five failed attempts, sign-in is blocked for 15 minutes. Only shop staff can look up a customer's balance, and only while serving them at the till.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If we change this policy, we will update the date at the top and, if the change is significant, let you know in the app.</p>
+
+  <h2>10. Waiting list for the iPhone version</h2>
+  <p>The waiting list for the iPhone version is closed: the app is now on the App Store and the download page no longer asks for any data. The email addresses that signed up (with the browser language and the date) are kept in Supabase (European Union) only to announce that the app is available, based on the consent given. We will delete the list once the announcement is sent or after 24 months at the latest. You can ask us to delete your email earlier by writing to <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>.</p>
+
+  <div class="box">
+    <strong>In short:</strong> you sign in with your phone and a PIN, we keep the minimum needed to track your points, we sell nothing and you can delete everything yourself from the app whenever you like.
+  </div>
+</section>
+
+<section id="zh">
+<p class="date">最后更新：2026年11月15日</p>
+
+  <h2>1. 谁负责您的数据</h2>
+  <p>数据控制者为 <strong>Tigo — un poco de todo</strong>，地址：Carrer de Cecili Metel 6, 07460 Pollença（西班牙巴利阿里群岛），是 Tigo 应用的所有者。本应用可在 Google Play（安卓）和 App Store（iPhone）下载。</p>
+  <p>如对您的数据有任何疑问，请联系：<a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>。</p>
+
+  <h2>2. 我们收集哪些数据</h2>
+  <div class="table-wrap"><table>
+    <tr><th>数据</th><th>用途</th></tr>
+    <tr><td>姓名</td><td>在收银台累积或兑换积分时识别您的身份</td></tr>
+    <tr><td>手机号码</td><td>识别您的账户并登录应用</td></tr>
+    <tr><td>6 位数 PIN 码</td><td>登录应用。以不可逆方式加密保存：任何人（包括店铺）都无法读取</td></tr>
+    <tr><td>您在店内的消费金额</td><td>计算您应得的积分</td></tr>
+    <tr><td>积分、代金券和礼品的余额及记录</td><td>管理会员积分计划</td></tr>
+    <tr><td>手机的通知标识符</td><td>向您发送新品及积分通知（仅在您开启通知时）</td></tr>
+    <tr><td>所选语言和通知偏好</td><td>以您的语言显示应用和通知</td></tr>
+    <tr><td>IP 地址（临时）</td><td>限制登录尝试次数，防止滥用。一到两天内删除</td></tr>
+  </table></div>
+  <p>您使用手机号码和自己设置的 6 位数 PIN 码登录：我们不要求提供电子邮箱，也不发送短信。我们不收集您的位置、通讯录、照片或任何支付信息。本应用不进行任何收款：所有商品均在实体店付款。</p>
+
+  <h2>3. 处理数据的依据</h2>
+  <ul>
+    <li><strong>为履行我们向您提供的服务</strong>（GDPR 第 6.1.b 条）：没有您的数据，我们无法记录您的积分或向您发放礼品。</li>
+    <li><strong>基于您的同意</strong>（第 6.1.a 条）：推送通知。您可随时在手机设置中撤回同意，积分提醒也可在应用的个人页面中关闭。</li>
+    <li><strong>基于正当利益</strong>（第 6.1.f 条）：通过临时限制登录尝试次数来保护账户安全。</li>
+  </ul>
+
+  <h2>4. 还有谁能看到</h2>
+  <p>我们不会出售或向任何人提供您的数据。仅有以下为本应用提供技术支持的服务商代表我们处理这些数据：</p>
+  <ul>
+    <li><strong>Supabase</strong> — 数据库与账户。服务器位于巴黎（欧盟）。</li>
+    <li><strong>Expo</strong> — 发送通知并分发应用更新。发送通知时仅接收您手机的标识符和通知内容。</li>
+    <li><strong>Apple Push Notification service</strong> — 在 iPhone 上送达通知。</li>
+    <li><strong>Firebase Cloud Messaging</strong>（Google）— 在安卓设备上送达通知。</li>
+    <li><strong>Google Gemini</strong> — 仅供店铺管理员用于生成和翻译商品介绍及通知内容，不会接收任何顾客数据。</li>
+  </ul>
+  <p>本应用通过 Google Play 或 App Store 下载，这两家商店依据各自的政策处理其自身的数据。上述服务商可能涉及向欧洲经济区以外传输数据，此类传输受欧盟委员会批准的标准合同条款保护。</p>
+
+  <h2>5. 保存期限</h2>
+  <p>在您的账户存续期间保存。如您删除账户，您的个人数据和积分余额将立即被永久删除。用于限制登录尝试的 IP 地址会在一到两天内删除。店铺的匿名财务记录可能依法保留。</p>
+  <p>请注意：如连续六个月没有消费，积分将会过期；过期前我们会提醒您。</p>
+
+  <h2>6. 您的权利</h2>
+  <p>您有权访问、更正、删除您的数据，限制或反对对其的处理，并要求我们以可携带的格式提供给您。如需行使上述权利，请发送邮件至 <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>，我们将在一个月内回复。</p>
+  <p>您可以随时在应用内通过 <em>我的 → 注销我的账户</em> 自行删除账户。如您已不再使用本应用，请发送邮件至 <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>（详见 <a href="eliminar-cuenta.html#zh">删除账户</a>）。</p>
+  <p>如您认为我们未妥善处理您的请求，可向西班牙数据保护局投诉（<a href="https://www.aepd.es">www.aepd.es</a>）。</p>
+
+  <h2>7. 未成年人</h2>
+  <p>本应用不面向 14 岁以下的未成年人。如发现未经父母或监护人同意的该年龄段未成年人账户，我们将予以删除。</p>
+
+  <h2>8. 安全</h2>
+  <p>所有通信均经过加密，数据访问受规则限制，任何顾客都无法查看他人的信息。PIN 码加密保存；连续输错五次后，登录将被锁定 15 分钟。只有店铺员工可以查询顾客的积分余额，且仅限于在收银台为其服务时。</p>
+
+  <h2>9. 政策变更</h2>
+  <p>如本政策有所修改，我们将更新页首的日期；如变更较为重要，我们会在应用内通知您。</p>
+
+  <h2>10. iPhone 版本候补名单</h2>
+  <p>iPhone 版本的候补名单已关闭：应用现已在 App Store 上架，下载页面不再收集任何数据。已登记的电子邮箱（连同浏览器语言和登记日期）保存在 Supabase（欧盟），仅用于通知应用已上线，处理依据为您当时给予的同意。我们将在发出通知后删除该名单，最迟不超过 24 个月。您也可以发送邮件至 <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> 要求提前删除您的邮箱。</p>
+
+  <div class="box">
+    <strong>总结：</strong>您使用手机号和 PIN 码登录，我们只保存记录积分所需的最少数据，绝不出售，您也可以随时在应用内自行删除全部数据。
+  </div>
+</section>
+
+<section id="de">
+<p class="date">Zuletzt aktualisiert: 15. November 2026</p>
+
+  <h2>1. Wer für deine Daten verantwortlich ist</h2>
+  <p>Verantwortlich ist <strong>Tigo — un poco de todo</strong>, ein Geschäft mit Sitz in Carrer de Cecili Metel 6, 07460 Pollença (Balearen, Spanien), Inhaber der App Tigo, die bei Google Play (Android) und im App Store (iPhone) erhältlich ist.</p>
+  <p>Kontakt-E-Mail für alle Fragen zu deinen Daten: <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>.</p>
+
+  <h2>2. Welche Daten wir erheben</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Daten</th><th>Wofür</th></tr>
+    <tr><td>Name</td><td>Dich an der Kasse erkennen, wenn Punkte gutgeschrieben oder eingelöst werden</td></tr>
+    <tr><td>Telefonnummer</td><td>Dein Konto erkennen und dich in der App anmelden</td></tr>
+    <tr><td>6-stellige PIN</td><td>Anmeldung in der App. Sie wird unumkehrbar verschlüsselt gespeichert: niemand, auch nicht der Laden, kann sie lesen</td></tr>
+    <tr><td>Betrag deiner Einkäufe im Laden</td><td>Deine Punkte berechnen</td></tr>
+    <tr><td>Punktestand und Verlauf von Punkten, Gutscheinen und Prämien</td><td>Das Treueprogramm verwalten</td></tr>
+    <tr><td>Benachrichtigungs-Kennung deines Handys</td><td>Dir Neuigkeiten und Hinweise zu deinen Punkten senden, nur wenn du sie aktivierst</td></tr>
+    <tr><td>Gewählte Sprache und Einstellungen für Mitteilungen</td><td>Die App und die Mitteilungen in deiner Sprache anzeigen</td></tr>
+    <tr><td>IP-Adresse, vorübergehend</td><td>Anmeldeversuche begrenzen und Missbrauch verhindern. Wird nach ein bis zwei Tagen gelöscht</td></tr>
+  </table></div>
+  <p>Du meldest dich mit deiner Telefonnummer und einer selbst gewählten 6-stelligen PIN an: Wir fragen nicht nach deiner E-Mail-Adresse und senden keine SMS. Wir erheben weder deinen Standort noch deine Kontakte, Fotos oder Zahlungsdaten. Die App wickelt keine Zahlungen ab: Alle Einkäufe werden im Laden bezahlt.</p>
+
+  <h2>3. Warum wir sie verarbeiten dürfen</h2>
+  <ul>
+    <li><strong>Zur Erfüllung unseres Angebots</strong> (Art. 6 Abs. 1 lit. b DSGVO): Ohne deine Daten könnten wir deine Punkte nicht führen und dir keine Prämien geben.</li>
+    <li><strong>Mit deiner Einwilligung</strong> (Art. 6 Abs. 1 lit. a): Mitteilungen. Du kannst sie jederzeit in den Einstellungen deines Handys widerrufen, die Erinnerungen auch in deinem Profil in der App.</li>
+    <li><strong>Aus berechtigtem Interesse</strong> (Art. 6 Abs. 1 lit. f): Schutz der Konten durch vorübergehende Begrenzung der Anmeldeversuche.</li>
+  </ul>
+
+  <h2>4. Wer sie sonst noch sieht</h2>
+  <p>Wir verkaufen deine Daten nicht und geben sie nicht weiter. Sie werden nur in unserem Auftrag von den technischen Dienstleistern verarbeitet, die die App betreiben:</p>
+  <ul>
+    <li><strong>Supabase</strong> — Datenbank und Konten. Server in Paris (Europäische Union).</li>
+    <li><strong>Expo</strong> — Versand der Mitteilungen und Bereitstellung der App-Updates. Für die Mitteilungen erhält es nur die Kennung deines Handys und den Text der Mitteilung.</li>
+    <li><strong>Apple Push Notification service</strong> — Zustellung der Mitteilungen auf dem iPhone.</li>
+    <li><strong>Firebase Cloud Messaging</strong> (Google) — Zustellung der Mitteilungen auf Android.</li>
+    <li><strong>Google Gemini</strong> — wird nur von den Administratoren des Ladens genutzt, um Produkte und Mitteilungen zu beschreiben und zu übersetzen. Es erhält keine Kundendaten.</li>
+  </ul>
+  <p>Die App wird über Google Play oder den App Store heruntergeladen, die ihre eigenen Daten nach ihren eigenen Richtlinien verarbeiten. Diese Dienstleister können Übermittlungen außerhalb des Europäischen Wirtschaftsraums mit sich bringen, die durch die von der Europäischen Kommission genehmigten Standardvertragsklauseln abgesichert sind.</p>
+
+  <h2>5. Wie lange wir sie speichern</h2>
+  <p>Solange dein Konto besteht. Wenn du dein Konto löschst, werden deine personenbezogenen Daten und dein Punktestand sofort und unwiderruflich gelöscht. Die zur Begrenzung der Anmeldeversuche verwendete IP-Adresse wird nach ein bis zwei Tagen gelöscht. Anonyme Buchhaltungsunterlagen des Ladens können aufgrund gesetzlicher Pflichten aufbewahrt werden.</p>
+  <p>Bitte beachte: Deine Punkte verfallen, wenn du sechs Monate lang nichts kaufst; wir erinnern dich vorher daran.</p>
+
+  <h2>6. Deine Rechte</h2>
+  <p>Du kannst auf deine Daten zugreifen, sie berichtigen oder löschen, ihre Verarbeitung einschränken oder ihr widersprechen und verlangen, dass wir sie dir in einem übertragbaren Format geben. Schreibe dazu an <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a>; wir antworten innerhalb eines Monats.</p>
+  <p>Du kannst dein Konto jederzeit selbst löschen, in der App unter <em>Profil → Mein Konto löschen</em>. Wenn du die App nicht mehr hast, schreibe an <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> (mehr dazu unter <a href="eliminar-cuenta.html#de">Konto löschen</a>).</p>
+  <p>Wenn du meinst, dass wir deine Anfrage nicht richtig bearbeitet haben, kannst du dich bei der spanischen Datenschutzbehörde beschweren (<a href="https://www.aepd.es">www.aepd.es</a>).</p>
+
+  <h2>7. Minderjährige</h2>
+  <p>Die App richtet sich nicht an Kinder unter 14 Jahren. Wenn wir ein Konto eines Kindes unter diesem Alter ohne Zustimmung der Eltern oder Erziehungsberechtigten entdecken, löschen wir es.</p>
+
+  <h2>8. Sicherheit</h2>
+  <p>Die Kommunikation ist verschlüsselt, und der Zugriff auf die Daten ist durch Regeln beschränkt, die verhindern, dass ein Kunde die Informationen eines anderen sieht. Die PIN wird verschlüsselt gespeichert; nach fünf Fehlversuchen wird die Anmeldung für 15 Minuten gesperrt. Nur das Personal des Ladens kann den Punktestand eines Kunden einsehen, und nur, während es ihn an der Kasse bedient.</p>
+
+  <h2>9. Änderungen dieser Richtlinie</h2>
+  <p>Wenn wir diese Richtlinie ändern, aktualisieren wir das Datum oben und informieren dich bei wichtigen Änderungen in der App.</p>
+
+  <h2>10. Warteliste für die iPhone-Version</h2>
+  <p>Die Warteliste für die iPhone-Version ist geschlossen: Die App ist jetzt im App Store, und die Download-Seite fragt keine Daten mehr ab. Die eingetragenen E-Mail-Adressen (mit Browsersprache und Datum) werden in Supabase (Europäische Union) nur gespeichert, um mitzuteilen, dass die App verfügbar ist, auf Grundlage der erteilten Einwilligung. Wir löschen die Liste, sobald die Mitteilung verschickt ist, spätestens nach 24 Monaten. Du kannst die Löschung deiner E-Mail-Adresse auch früher verlangen, indem du an <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> schreibst.</p>
+
+  <div class="box">
+    <strong>Kurz gesagt:</strong> Du meldest dich mit deiner Telefonnummer und einer PIN an, wir speichern nur das Nötigste, um deine Punkte zu führen, verkaufen nichts davon und du kannst jederzeit alles selbst in der App löschen.
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="name">Tigo — un poco de todo</span>
+    Carrer de Cecili Metel 6, 07460 Pollença, Illes Balears<br>
+    <a href="mailto:tigoupdt@gmail.com">tigoupdt@gmail.com</a> · <a href="eliminar-cuenta.html">Eliminar mi cuenta</a>
+  </div>
+</footer>
+
+</body>
+</html>
